@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 가상환경
+.venv/
+venv/
+env/
+
+# 로컬 비밀값 (MY_GITHUB_TOKEN, REAL_API 등)
+.env
+.env.*
+!.env.example
+
+# IDE / 에디터
+.idea/
+.openidea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
